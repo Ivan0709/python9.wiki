@@ -1,3 +1,46 @@
+1. Програмв, яка обчислює і виводить на екран суму двох чисел (наприклад, 2 і 3).
+```python
+a = 2
+b = 3
+sum = a + b
+print("Сума двох чисел:", sum)
+```
+2. програма, яка друкує всі числа від 1 до 10.
+
+```python
+for i in range(1, 11):
+    print(i)
+```
+3. програма, яка обчислює суму перших 10 чисел (1 + 2 + 3 + ... + 10).
+```python
+sum = 0
+for i in range(1, 11):
+    sum += i
+print(sum)
+
+```
+4. програма, яка перевіряє, чи є число парним.
+```python
+num = int(input("Enter a number: "))
+if num % 2 == 0:
+    print("The number is even")
+else:
+    print("The number is odd")
+```
+5. програма, яка знаходить найбільший з трьох чисел.
+```python
+a = int(input("Enter the first number: "))
+b = int(input("Enter the second number: "))
+c = int(input("Enter the third number: "))
+if a > b and a > c:
+    print("The first number is the largest")
+elif b > a and b > c:
+    print("The second number is the largest")
+else:
+    print("The third number is the largest")
+```
+### завдання для самостійного опрацювання.
+
 1. Обчисліть площу і периметр прямокутної кімнати шириною 12.5 метрів і довжиною 16.7 метра.
 2. За допомогою функції float () перетворіть рядок '12 .34' в число. Переконайтеся, що в результаті дійсно виходить число!
 3. За допомогою функції int () перетворіть число 56.78 в ціле. У більшу або в меншу сторону відбувається округлення в даному випадку?
