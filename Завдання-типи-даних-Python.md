@@ -8,5 +8,5 @@
 
 або середовище IDLE.
 
-![222654391-122371e8-c2c3-4630-b673-5859349bac64](https://user-images.githubusercontent.com/126462370/22451239
-3-130ec694-8401-4607-85e0-35c38aa6ba7a.png)
+
+![222654391-122371e8-c2c3-4630-b673-5859349bac64](https://user-images.githubusercontent.com/126462370/224542837-6f3e6086-cc74-405b-b615-5462348845f0.png)
